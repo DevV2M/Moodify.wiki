@@ -1,6 +1,6 @@
 USERS
 > -USER_ID
-> -USER_NAME
+>>  -USER_NAME
 > -NAME
 > -IMAGE
 
